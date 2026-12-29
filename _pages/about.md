@@ -20,7 +20,7 @@ I'm a master's student at **USTC's MIRACLE Lab**, advised by [Prof. S. Kevin Zho
 
 My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent Hunyuan** (QingYun Plan / 青云计划), with previous internships at Tencent WXG, miHoYo, and Siemens.
 
-<p><a href="{{ site.author.googlescholar }}">Google Scholar</a></p>
+<p><a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="cv.pdf" type="application/pdf" hreflang="zh-CN">CV (中文 PDF)</a></p>
 
 <p class="intro-contact"><a href="mailto:wuchenxu@mail.ustc.edu.cn">wuchenxu@mail.ustc.edu.cn</a></p>
 </div>
@@ -387,8 +387,6 @@ Chenyue Zhou, Mingxuan Wang, Yanbiao Ma, **Chenxu Wu**, Wanyi Chen, Zhe Qian, ..
 ## Contact
 {: #contact }
 - **Email:** wuchenxu@mail.ustc.edu.cn, wuchenxu02@gmail.com
-- **Phone:** +86-18092338200
-- **WeChat:** wcx18092338200
 - **QQ:** 727004430
 
 {% include visitor-map.html %}
