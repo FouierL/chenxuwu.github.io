@@ -18,7 +18,7 @@ redirect_from:
 
 I'm a master's student at **USTC's MIRACLE Lab**, advised by [Prof. S. Kevin Zhou](https://scholar.google.com/citations?user=8eNm2GMAAAAJ&hl) and [Dr. Zihang Jiang](https://zihangjiang.github.io/).
 
-My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent Hunyuan** (QingYun Plan / 青云计划), with previous internships at Tencent WXG, miHoYo, and Siemens.
+My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent Hunyuan** (QingYun Plan / 青云计划), with previous internships at Tencent WXG and miHoYo.
 
 <p><a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="cv.pdf" type="application/pdf" hreflang="zh-CN">CV (中文 PDF)</a></p>
 
@@ -113,13 +113,6 @@ My research focuses on **GUI agents** and **multimodal generation**. I'm current
     </div>
   </div>
   <div class="news-item">
-    <time class="news-date" datetime="2024-09">2024.09</time>
-    <span class="news-icon" aria-hidden="true">🤝</span>
-    <div class="news-copy">
-      <p>Wrapped up a memorable internship at <strong>Siemens</strong>.</p>
-    </div>
-  </div>
-  <div class="news-item">
     <time class="news-date" datetime="2024-06">2024.06</time>
     <span class="news-icon" aria-hidden="true">🎓</span>
     <div class="news-copy">
@@ -131,13 +124,6 @@ My research focuses on **GUI agents** and **multimodal generation**. I'm current
     <span class="news-icon" aria-hidden="true">🏅</span>
     <div class="news-copy">
       <p>Received the <strong>XJTU Outstanding Graduate Student Award</strong>.</p>
-    </div>
-  </div>
-  <div class="news-item">
-    <time class="news-date" datetime="2024-05">2024.05</time>
-    <span class="news-icon" aria-hidden="true">💼</span>
-    <div class="news-copy">
-      <p>Started my internship at <strong>Siemens</strong> in Shanghai.</p>
     </div>
   </div>
   <div class="news-item">
@@ -373,13 +359,6 @@ Chenyue Zhou, Mingxuan Wang, Yanbiao Ma, **Chenxu Wu**, Wanyi Chen, Zhe Qian, ..
     <div class="experience-copy">
       <h3>miHoYo</h3>
       <p class="experience-meta"><span>2025.06 – 2025.10</span><span>Shanghai, China</span></p>
-    </div>
-  </li>
-  <li class="experience-item">
-    <div class="experience-logo"><img src="images/companies/siemens.svg" alt="" width="112" height="44" loading="lazy" decoding="async"></div>
-    <div class="experience-copy">
-      <h3>Siemens</h3>
-      <p class="experience-meta"><span>2024.05 – 2024.09</span><span>Shanghai, China</span></p>
     </div>
   </li>
 </ul>
