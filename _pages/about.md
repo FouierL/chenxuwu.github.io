@@ -18,7 +18,7 @@ redirect_from:
 
 I'm a master's student at **USTC's MIRACLE Lab**, advised by [Prof. S. Kevin Zhou](https://scholar.google.com/citations?user=8eNm2GMAAAAJ&hl) and [Dr. Zihang Jiang](https://zihangjiang.github.io/).
 
-My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent Hunyuan** (QingYun Plan / 青云计划), with previous internships at Tencent WXG and miHoYo.
+My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent** (QingYun Plan / 青云计划), with previous internships at Tencent WXG and miHoYo.
 
 <p><a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="cv.pdf" type="application/pdf" hreflang="zh-CN">CV (中文 PDF)</a> · <a href="cv-en.pdf" type="application/pdf" hreflang="en">CV (English PDF)</a></p>
 
@@ -47,7 +47,7 @@ My research focuses on **GUI agents** and **multimodal generation**. I'm current
     <time class="news-date" datetime="2026-01">2026.01</time>
     <span class="news-icon" aria-hidden="true">💼</span>
     <div class="news-copy">
-      <p>Joined <strong>Tencent Hunyuan</strong> as a GUI Agent intern (<strong>QingYun Plan</strong>).</p>
+      <p>Joined <strong>Tencent</strong> as a GUI Agent intern (<strong>QingYun Plan</strong>).</p>
     </div>
   </div>
 </div>
@@ -147,7 +147,7 @@ My research focuses on **GUI agents** and **multimodal generation**. I'm current
 
 [UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations]({{ resources.paper }})
 
-Tencent HY Frontier Team &nbsp;·&nbsp; **Chenxu Wu** (Core Contributor)
+Tencent &nbsp;·&nbsp; **Chenxu Wu** (Core Contributor)
 
 - An open-weight foundation *GUI Agent* built with an environment-grounded data flywheel and in-context demonstration learning; it reaches **77.0%** on OSWorld-Verified.
 
@@ -339,9 +339,9 @@ Chenyue Zhou, Mingxuan Wang, Yanbiao Ma, **Chenxu Wu**, Wanyi Chen, Zhe Qian, ..
 
 <ul class="experience-list" role="list">
   <li class="experience-item">
-    <div class="experience-logo"><img src="images/companies/hunyuan.png" alt="" width="112" height="44" loading="lazy" decoding="async"></div>
+    <div class="experience-logo"><img src="images/companies/tencent.png" alt="" width="112" height="44" loading="lazy" decoding="async"></div>
     <div class="experience-copy">
-      <h3>Tencent Hunyuan</h3>
+      <h3>Tencent</h3>
       <p class="experience-team">TEG · Foundation Model Dept.</p>
       <p class="experience-meta"><span>2026.01 – Present</span><span>Shenzhen, China</span></p>
     </div>
