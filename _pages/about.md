@@ -18,7 +18,7 @@ redirect_from:
 
 I'm a master's student at **USTC's MIRACLE Lab**, advised by [Prof. S. Kevin Zhou](https://scholar.google.com/citations?user=8eNm2GMAAAAJ&hl) and [Dr. Zihang Jiang](https://zihangjiang.github.io/).
 
-My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent** (QingYun Plan / 青云计划), with previous internships at Tencent WXG and miHoYo.
+My research focuses on **GUI agents** and **multimodal generation**. I'm currently a GUI Agent intern at **Tencent**, with previous internships at Tencent WXG and miHoYo.
 
 <p><a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="cv.pdf" type="application/pdf" hreflang="zh-CN">CV (中文 PDF)</a> · <a href="cv-en.pdf" type="application/pdf" hreflang="en">CV (English PDF)</a></p>
 
@@ -47,7 +47,7 @@ My research focuses on **GUI agents** and **multimodal generation**. I'm current
     <time class="news-date" datetime="2026-01">2026.01</time>
     <span class="news-icon" aria-hidden="true">💼</span>
     <div class="news-copy">
-      <p>Joined <strong>Tencent</strong> as a GUI Agent intern (<strong>QingYun Plan</strong>).</p>
+      <p>Joined <strong>Tencent</strong> as a GUI Agent intern.</p>
     </div>
   </div>
 </div>
